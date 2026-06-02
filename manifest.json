@@ -1,0 +1,22 @@
+{
+  "name": "PE LFV",
+  "short_name": "PE LFV",
+  "description": "Plano de Emergência LFV 400 kV",
+  "display": "standalone",
+  "background_color": "#006400",
+  "theme_color": "#006400",
+  "orientation": "portrait",
+  "start_url": ".",
+  "icons": [
+    {
+      "src": "ICONE.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "ICONE.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
